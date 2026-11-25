@@ -26,6 +26,8 @@ setup(
         'console_scripts': [
             "count_until_server = my_py_pkg.count_until_sever:main",
             "count_until_client = my_py_pkg.count_until_client:main",
+            "move_robot_server = my_py_pkg.move_robot_sever:main",
+            'move_robot_client = my_py_pkg.move_robot_client:main',
         ],
     },
 )
